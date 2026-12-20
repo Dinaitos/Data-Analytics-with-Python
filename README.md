@@ -8,6 +8,7 @@ Proyecto final de formación en análisis de datos, desarrollado en Python utili
 - `ventas.csv`: registros de ventas.
 - `marketing.csv`: campañas de marketing.
 - `clientes.csv`: datos ficticios de clientes.
+- `proyectofinal.pdf`: documento del proyecto final.
 
 ## Herramientas
 
