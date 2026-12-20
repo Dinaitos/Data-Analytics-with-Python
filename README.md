@@ -7,6 +7,7 @@ Proyecto final de formación en análisis de datos, desarrollado en Python utili
 - `import pandas as pd.py`: código de análisis, limpieza y visualización.
 - `ventas.csv`: registros de ventas.
 - `marketing.csv`: campañas de marketing.
+- `clientes.csv`: datos ficticios de clientes.
 
 ## Herramientas
 
